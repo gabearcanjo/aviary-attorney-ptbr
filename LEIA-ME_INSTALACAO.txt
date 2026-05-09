@@ -1,0 +1,38 @@
+TRADUÇÃO PT-BR - AVIARY ATTORNEY
+
+IMPORTANTE
+- Este pacote NÃO contém o jogo completo.
+- O usuário precisa possuir a cópia original de Aviary Attorney.
+- Esta tradução foi organizada para ser aplicada sobre o `package.nw` original do jogo.
+
+INSTALAÇÃO
+1. Feche o jogo.
+2. Extraia este pacote em qualquer pasta.
+3. Execute `aplicar_traducao_package_nw.ps1`.
+4. Quando o script pedir, informe a pasta principal do Aviary Attorney.
+5. O script fará backup automático do `package.nw` original.
+6. Abra o jogo normalmente.
+
+ESTRUTURA DESTE PACOTE
+- aplicar_traducao_package_nw.ps1
+  Script que aplica a tradução ao `package.nw` original do usuário.
+- package\
+  Contém apenas os arquivos alterados pela tradução.
+
+COMO REVERTER
+1. Feche o jogo.
+2. Apague o `package.nw` modificado.
+3. Renomeie o backup `package.backup_ptbr_*.nw` para `package.nw`.
+
+LIMITAÇÕES CONHECIDAS
+- Os seguintes assets foram mantidos no original em inglês por estabilidade técnica:
+  - Click to begin
+  - Paused
+  - Skip
+  - Créditos iniciais
+
+ARQUIVOS IMPORTANTES
+- data.js
+- c2runtime.js
+- fontes e spritefonts modificadas
+- JSONs e PNGs alterados pela tradução
